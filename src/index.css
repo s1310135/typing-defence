@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+
+:root {
+  font-family:
+    ui-rounded, 'Trebuchet MS', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.95);
+  background: #090d18;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  overflow-y: auto;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.laser-beam {
+  transform-origin: left center;
+  animation: laserFlash 180ms ease-out forwards;
+  box-shadow:
+    0 0 12px rgba(253, 224, 71, 0.8),
+    0 0 24px rgba(251, 146, 60, 0.45);
+}
+
+@keyframes laserFlash {
+  0% {
+    opacity: 0;
+    transform: scaleX(0.1);
+  }
+  35% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scaleX(1);
+  }
+}
